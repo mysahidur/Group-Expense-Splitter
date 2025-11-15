@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Group Expense Splitter — Split &amp; Settle Trip Bills</title>
+  <meta name="description" content="Group Expense Splitter: add purchases, see who owes whom, and get instant settlement suggestions. Works for any group and any expense, all in your browser." />
+  <meta property="og:title" content="Group Expense Splitter — Split &amp; Settle Trip Bills" />
+  <meta property="og:description" content="Split group expenses easily, track IOUs, and get settlement suggestions. Local, private, and fast." />
+  <meta property="og:type" content="website" />
+  <meta name="theme-color" content="#111827" />
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <meta property="og:image" content="og-image.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Group Expense Splitter — Split &amp; Settle Trip Bills" />
+  <meta name="twitter:description" content="Split group expenses easily, track IOUs, and get settlement suggestions. Local, private, and fast." />
+  <meta name="twitter:image" content="og-image.svg" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="container">
+  <h1>Group Expense Splitter</h1>
+  <p class="subtitle">Split &amp; Settle Group Bills</p>
+    </header>
+
+    <main class="container">
+      <section class="card" aria-labelledby="add-expense-title">
+        <h2 id="add-expense-title">Add an expense</h2>
+        <form id="expense-form" autocomplete="off">
+          <div class="grid">
+            <div class="field">
+              <label for="name">Person</label>
+              <input id="name" name="name" list="names" placeholder="e.g., Alice" required />
+              <datalist id="names"></datalist>
+            </div>
+            <div class="field">
+              <label for="amount">Amount</label>
+              <input id="amount" name="amount" type="number" step="0.01" min="0" inputmode="decimal" placeholder="0.00" required />
+            </div>
+            <div class="field">
+              <label for="desc">Note (optional)</label>
+              <input id="desc" name="desc" placeholder="Lunch, cab, etc." />
+            </div>
+          </div>
+          <div class="actions">
+            <button type="submit" class="primary">Add</button>
+            <button type="button" id="sample" class="ghost">Add sample data</button>
+            <span class="spacer"></span>
+            <button type="button" id="clear-all" class="danger">Clear all</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="entries-title">
+        <h2 id="entries-title">Entries</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Person</th>
+                <th class="num">Amount</th>
+                <th>Note</th>
+                <th class="num">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="entries-body"></tbody>
+            <tfoot>
+              <tr>
+                <th>Total</th>
+                <th class="num" id="total-amount">—</th>
+                <th colspan="2"></th>
+              </tr>
+            </tfoot>
+          </table>
+        </div>
+      </section>
+
+      <section class="card" aria-labelledby="summary-title">
+        <h2 id="summary-title">Per-person summary</h2>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Person</th>
+                <th class="num">Spent</th>
+                <th class="num">Share</th>
+                <th class="num">Net</th>
+              </tr>
+            </thead>
+            <tbody id="summary-body"></tbody>
+          </table>
+        </div>
+        <p id="share-note" class="muted"></p>
+      </section>
+
+      <section class="card" aria-labelledby="settlement-title">
+        <h2 id="settlement-title">Settlement suggestions</h2>
+        <ol id="settlement-list" class="settlement"></ol>
+        <p id="settlement-empty" class="muted" hidden>
+          Add at least two people and some expenses to see who should pay whom.
+        </p>
+      </section>
+    </main>
+
+    <footer class="container footer">
+      <p class="muted">All calculations happen in your browser. Data is saved locally on this device.</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>

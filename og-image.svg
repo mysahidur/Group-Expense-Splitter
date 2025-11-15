@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0f172a" />
+      <stop offset="1" stop-color="#0b1220" />
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#6366f1" />
+      <stop offset="1" stop-color="#4f46e5" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)" />
+  <g opacity="0.2">
+    <circle cx="150" cy="120" r="120" fill="#1f2937"/>
+    <circle cx="1080" cy="40" r="160" fill="#0b1324"/>
+  </g>
+  <g transform="translate(100,120)">
+    <rect x="0" y="0" width="1000" height="390" rx="24" fill="#111827" stroke="#1f2937" />
+    <g transform="translate(60,60)">
+      <text x="0" y="0" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu" font-size="64" font-weight="700" fill="#e5e7eb">
+        Group Expense Splitter
+      </text>
+      <text x="0" y="76" font-family="Inter, system-ui, -apple-system, Segoe UI, Roboto, Ubuntu" font-size="36" fill="#94a3b8">
+        Split &amp; Settle Group Bills
+      </text>
+      <g transform="translate(0,140)">
+        <rect x="0" y="0" width="560" height="120" rx="16" fill="#0b1220" stroke="#243042"/>
+        <text x="24" y="48" font-size="28" fill="#e5e7eb" font-family="Inter, system-ui, -apple-system">
+          • Add expenses
+        </text>
+        <text x="24" y="84" font-size="28" fill="#e5e7eb" font-family="Inter, system-ui, -apple-system">
+          • See who owes whom
+        </text>
+      </g>
+      <g transform="translate(600,140)">
+        <rect x="0" y="0" width="340" height="120" rx="16" fill="#0b1220" stroke="#243042"/>
+        <text x="24" y="48" font-size="28" fill="#e5e7eb" font-family="Inter, system-ui, -apple-system">
+          • Settle up fast
+        </text>
+        <text x="24" y="84" font-size="24" fill="#94a3b8" font-family="Inter, system-ui, -apple-system">
+          Local • Private • Fast
+        </text>
+      </g>
+    </g>
+  </g>
+  <g transform="translate(1040,520)">
+    <circle cx="0" cy="0" r="52" fill="url(#accent)"/>
+    <g transform="translate(-18,-12)" fill="#fff">
+      <circle cx="0" cy="0" r="8"/>
+      <circle cx="24" cy="0" r="8"/>
+      <circle cx="12" cy="16" r="8"/>
+    </g>
+  </g>
+</svg>
